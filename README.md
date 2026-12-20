@@ -4,7 +4,7 @@
 
 ![Stick Windows](screenshots/cover.png)
 
-## ▶ [DEMO動画を見る](https://www.youtube.com/watch?v=vmcPkGd0bx0))
+## ▶ [DEMO動画を見る](https://www.youtube.com/watch?v=vmcPkGd0bx0)
 ## ▶ [ブラウザで今すぐプレイ](https://naokyan2nd.github.io/StickWindows/)
 
 > **https://naokyan2nd.github.io/StickWindows/**<br>
